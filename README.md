@@ -67,17 +67,17 @@ Addresses start at 0. Instructions can access memory locations from 0 to 9.
 -------------------------------------------------------------------------------
 The simulator supports 7 instructions.
 
-┌──────────┬────────────────────────────────────────────────────────────┐
-│Instruction│ Description                                               │
-├──────────┼────────────────────────────────────────────────────────────┤
-│ LOAD X   │ Loads the value at memory address X into AC.               │
-│ ADD X    │ Adds the value at memory address X to AC.                  │
-│ SUBT X   │ Subtracts the value at memory address X from AC.           │
-│ STORE X  │ Stores the value of AC at memory address X.                │
-│ INPUT    │ Reads an integer from the user into AC.                    │
-│ OUTPUT   │ Displays the current value of AC.                          │
-│ HALT     │ Stops program execution.                                   │
-└──────────┴────────────────────────────────────────────────────────────┘
+┌───────────┬────────────────────────────────────────────────────────────┐
+│Instruction│ Description                                                │
+├───────────┼────────────────────────────────────────────────────────────┤
+│ LOAD X    │ Loads the value at memory address X into AC.               │
+│ ADD X     │ Adds the value at memory address X to AC.                  │
+│ SUBT X    │ Subtracts the value at memory address X from AC.           │
+│ STORE X   │ Stores the value of AC at memory address X.                │
+│ INPUT     │ Reads an integer from the user into AC.                    │
+│ OUTPUT    │ Displays the current value of AC.                          │
+│ HALT      │ Stops program execution.                                   │
+└───────────┴────────────────────────────────────────────────────────────┘
 
 X represents a memory address from 0 to 9.
 

@@ -123,9 +123,7 @@ public class Simulator {
         }
 
         program = newProgram;
-
         resetCPU();
-
         System.out.println("\nNew program loaded successfully!");
         displayProgram();
     }
